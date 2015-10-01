@@ -5,3 +5,5 @@ Homestead Update
 Initial Pull
 composer install
 composer update
+
+composer dump-autoload
